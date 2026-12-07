@@ -1,0 +1,15 @@
+target/
+data/
+prompts/
+docs/arquitetura.md
+*.mv.db
+*.trace.db
+*.lock.db
+
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+nb-configuration.xml
